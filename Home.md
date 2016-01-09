@@ -1,5 +1,5 @@
 Welcome to the WaveMesh wiki!
 
-![Specular Shading](https://gfycat.com/WastefulQueasyHamadryas)
+![Specular Shading](https://dl.dropboxusercontent.com/u/89945946/screenshots/WaveMesh/Smooth.gif)
 
-![Flat Shading](https://gfycat.com/FatherlyIllinformedChafer)
+![Flat Shading](https://dl.dropboxusercontent.com/u/89945946/screenshots/WaveMesh/Flat.gif)
